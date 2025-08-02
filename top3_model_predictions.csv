@@ -1,0 +1,4 @@
+player,stat_type,stat_target,line,proj,rf_prob,prediction
+Ben Sheppard,1.5Reb + Ast,PRA,2.4,0.9,0.976,1
+Kenrich Williams,4.5Pts + Reb,PRA,3.6,0.9,0.928,1
+Tony Bradley,4.5Pts + Reb,PRA,3.6,0.9,0.7,1
